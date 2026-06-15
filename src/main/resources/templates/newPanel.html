@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard | JobNest</title>
+    <link rel="stylesheet" th:href="@{/newpanel.css}">
+</head>
+<body>
+
+<div class="admin-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>Admin Panel</h2>
+        <a th:href="@{/admin/home}">Home</a>
+        <a th:href="@{/admin/dashboard}">Dashboard</a>
+        <a th:href="@{/admin/jobs}">Jobs</a>
+        <a th:href="@{/admin/job/add}">Add Job</a>
+        <a th:href="@{/admin/viewApplication}">View Application</a>
+        <a th:href="@{/logout}">Logout</a>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <div class="header">
+            <h1>Job Management</h1>
+            <a th:href="@{/admin/job/add}" class="add-btn">+ Add Job</a>
+        </div>
+
+        <!-- JOB TABLE -->
+        <table>
+            <thead>
+            <tr>
+                <th>Title</th>
+                <th>Company</th>
+                <th>Location</th>
+                <th>Experience</th>
+                <th>Actions</th>
+            </tr>
+            </thead>
+
+        </table>
+
+    </main>
+</div>
+
+</body>
+</html>

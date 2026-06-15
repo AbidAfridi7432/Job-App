@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #f4f6f9;
+}
+
+/* TOP BAR */
+.topbar {
+    height: 60px;
+    background: #1e293b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logout-btn {
+    color: white;
+    text-decoration: none;
+    background: #ef4444;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+/* LAYOUT */
+.layout {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    background: #0f172a;
+    height: calc(100vh - 60px);
+    padding-top: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: #cbd5f5;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background: #1e293b;
+    color: white;
+}
+
+/* CONTENT */
+.content {
+    flex: 1;
+    padding: 30px;
+}
+
+/* FORM */
+.job-form {
+    max-width: 400px;
+}
+
+.job-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+.job-form button {
+    padding: 10px 16px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}

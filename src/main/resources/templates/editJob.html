@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Job</title>
+    <link rel="stylesheet" th:href="@{/edit.css}">
+</head>
+<body>
+
+<h1>Edit Job</h1>
+
+<form th:action="@{/job/edit/{id}(id=${job.id})}"
+      th:object="${job}"
+      method="post">
+
+    <input type="hidden" th:field="*{id}" />
+
+    <label>Job Title</label>
+    <input type="text" th:field="*{jobTitle}" /><br/>
+
+    <label>Job Profile</label>
+    <input type="text" th:field="*{jobProfile}" /><br/>
+
+    <label>Description</label>
+    <textarea th:field="*{jobDescription}"></textarea><br/>
+
+    <label>Experience</label>
+    <input type="text" th:field="*{requiredExperience}" /><br/>
+
+    <label>Tech Stack</label>
+    <input type="text" th:field="*{techStack}" /><br/>
+
+    <button type="submit">Update Job</button>
+</form>
+
+</body>
+</html>

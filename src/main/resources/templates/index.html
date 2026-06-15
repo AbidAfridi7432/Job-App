@@ -1,0 +1,48 @@
+
+<!--new-->
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.thymeleaf.org
+http://www.thymeleaf.org ">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Portal</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+    <h2>JobNest</h2>
+    <nav>
+        <a href="/">HOME</a>
+        <a href="/viewAllJobs">VIEW ALL JOBS</a>
+        <a href="/about">ABOUT US</a>
+        <a href="/login">LOGIN</a>
+        <a href="/register">REGISTER</a>
+        <a href="/AdminPanel">ADMIN PANEL</a>
+        <a href="/newpanel">New PANEL</a>
+
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Find Your Dream Job Here</h1>
+    <p>Search thousands of job opportunities in one place</p>
+
+    <form th:action="@{/jobs/search}" method="get" class="search-bar">
+        <input type="text" name="keyword" placeholder="Job title, company or keyword">
+        <input type="text" name="location" placeholder="City or Location">
+        <button type="submit">Search</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 JobApp | Made with Spring Boot & Thymeleaf</p>
+</footer>
+
+</body>
+</html>

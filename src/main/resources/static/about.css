@@ -1,0 +1,33 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #0d6efd;
+    color: white;
+    padding: 15px 30px;
+}
+
+/* About Section */
+.about-container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.about-container h2 {
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+.about-container p {
+    line-height: 1.6;
+    color: #333;
+}

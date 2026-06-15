@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Add / Edit Job</title>
+    <link rel="stylesheet" th:href="@{/addjob.css}">
+</head>
+<body>
+
+<div class="container">
+    <h2 th:text="${job.id == null ? 'Add New Job' : 'Edit Job'}"></h2>
+
+    <form th:action="@{/addJob/save}" th:object="${job}" method="post">
+
+        <!-- REQUIRED FOR UPDATE -->
+        <input type="hidden" th:field="*{id}" />
+
+        <div class="form-group">
+            <label>Job Title</label>
+            <input type="text" th:field="*{jobTitle}" required>
+        </div>
+
+        <div class="form-group">
+            <label>Job Profile</label>
+            <input type="text" th:field="*{jobProfile}" required>
+        </div>
+
+        <div class="form-group">
+            <label>Description</label>
+            <textarea th:field="*{jobDescription}" required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Experience</label>
+            <input type="number" th:field="*{requiredExperience}" required>
+        </div>
+
+        <div class="form-group">
+                    <label>Tech Stack</label>
+                    <div class="tech-stack">
+                        <label><input type="checkbox" th:field="*{techStack}" value="Java"> Java</label>
+                        <label><input type="checkbox" th:field="*{techStack}" value="Python"> Python</label>
+                        <label><input type="checkbox" th:field="*{techStack}" value="Spring Boot"> Spring Boot</label>
+                        <label><input type="checkbox" th:field="*{techStack}" value="TypeScript"> TypeScript</label>
+                        <label><input type="checkbox" th:field="*{techStack}" value="JavaScript"> JavaScript</label>
+                        <label><input type="checkbox" th:field="*{techStack}" value="C++"> C++</label>
+                        <label><input type="checkbox" th:field="*{techStack}" value="React"> React</label>
+                        <label><input type="checkbox" th:field="*{techStack}" value="Hibernate"> Hibernate</label>
+                        <label><input type="checkbox" th:field="*{techStack}" value="HTML"> HTML</label>
+                        <label><input type="checkbox" th:field="*{techStack}" value="CSS"> CSS</label>
+                        <label><input type="checkbox" th:field="*{techStack}" value="MySQL"> MySQL</label>
+                    </div>
+                </div>
+
+
+
+        <button type="submit" class="btn">
+            <span th:text="${job.id == null ? 'Add Job' : 'Update Job'}"></span>
+        </button>
+
+    </form>
+</div>
+
+</body>
+</html>

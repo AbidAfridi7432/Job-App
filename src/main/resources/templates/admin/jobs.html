@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Admin Jobs</title>
+    <link rel="stylesheet" th:href="@{/css/admin.css}">
+</head>
+<body>
+
+<div th:replace="admin/fragments/navbar :: adminNavbar"></div>
+
+<div class="layout">
+    <div th:replace="admin/fragments/sidebar :: adminSidebar"></div>
+
+    <main class="content">
+        <h1>All Jobs</h1>
+        <p>List of posted jobs will appear here.</p>
+    </main>
+</div>
+
+</body>
+</html>

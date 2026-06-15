@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title> ADMIN PANEL | JobNest</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <h2>JobNest</h2>
+    <nav>
+        <a href="/">HOME</a>
+        <a href="/viewAllUserJob">JOBS</a>
+        <a href="/addJob">ADD JOB</a>
+        <a href="/viewApplication">View Application</a>
+<!--        <a href="/dashboard">DASHBOARD</a>-->
+        <a href="/logout">LOGOUT</a>
+    </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <h1>ADMIN PANEL</h1>
+    <p>Welcome to JobNest Management Panel</p>
+</section>
+
+<!-- ================= DASHBOARD CARDS ================= -->
+<section class="dashboard-cards">
+    <div class="card">
+        <h3>Total Jobs</h3>
+        <p th:text="${totalJobs}">12</p>
+    </div>
+
+    <div class="card">
+        <h3>Active Users</h3>
+        <p th:text="${totalUsers}">5</p>
+    </div>
+
+    <div class="card">
+        <h3>Applications</h3>
+        <p th:text="${totalApplications}">28</p>
+    </div>
+
+    <div class="card">
+        <h3>New Jobs</h3>
+        <p th:text="${newJobs}">3</p>
+    </div>
+</section>
+
+<!-- ================= TABLE ================= -->
+<section class="table-section">
+    <h2>Recent Jobs</h2>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Title</th>
+            <th>Company</th>
+            <th>Location</th>
+            <th>Experience</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="job : ${jobs}">
+            <td th:text="${job.title}">Java Developer</td>
+            <td th:text="${job.company}">ABC Ltd</td>
+            <td th:text="${job.location}">Karachi</td>
+            <td th:text="${job.experience}">2+ Years</td>
+        </tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>© 2026 JobNest | Built with Spring Boot & Thymeleaf</p>
+</footer>
+
+</body>
+</html>
+
+
+
+

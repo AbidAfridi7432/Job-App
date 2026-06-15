@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>All Jobs</title>
+    <link rel="stylesheet" th:href="@{/viewAllJobs.css}">
+</head>
+<body>
+
+<div class="page-container">
+
+    <h1>Available Jobs</h1>
+    <p class="subtitle">Explore the latest job opportunities</p>
+
+    <div class="job-list">
+
+        <!-- Job Card -->
+        <div class="job-card" th:each="job : ${jobs}">
+
+            <h2 th:text="${job.jobTitle}">Job Title</h2>
+
+            <p class="company" th:text="${job.jobProfile}">
+                Job Profile
+            </p>
+
+            <p class="location" th:text="${job.location}">
+                Location
+            </p>
+
+            <p class="experience"
+               th:text="'Experience: ' + ${job.requiredExperience} + ' years'">
+            </p>
+
+            <p class="description"
+               th:text="${job.jobDescription}">
+                Job description here...
+            </p>
+
+            <p class="tech"
+               th:text="'Tech Stack: ' + ${job.techStack}">
+
+            </p>
+<!--            <button class="apply-btn">Apply Now</button>-->
+
+            <!--Apply-->
+            <a th:href="@{/job/apply/{id}(id=${job.id})}"
+               class="apply-btn">Apply Now</a>
+<!--            &lt;!&ndash;Edit Button&ndash;&gt;-->
+<!--            <a th:href="@{/job/edit/{id}(id=${job.id})}"-->
+<!--               class="edit-btn">Edit</a>-->
+
+<!--            &lt;!&ndash; Delete button &ndash;&gt;-->
+<!--            <form th:action="@{/job/delete/{id}(id=${job.id})}"-->
+<!--                  method="post"-->
+<!--                  style="display:inline">-->
+<!--                <button type="submit"-->
+<!--                        onclick="return confirm('Are you sure you want to delete this job?');">-->
+<!--                    Delete-->
+<!--                </button>-->
+            </form>
+
+        </div>
+
+        <!-- If no jobs -->
+        <p class="no-jobs" th:if="${#lists.isEmpty(jobs)}">
+            No jobs posted yet.
+        </p>
+
+    </div>
+
+</div>
+
+</body>
+</html>

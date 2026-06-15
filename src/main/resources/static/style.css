@@ -1,0 +1,154 @@
+/* General Page Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #083D77;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar */
+header {
+    background: #fff;
+    color: #000;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h2 {
+    margin: 0;
+}
+header nav a {
+    color: #000;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #083D77;
+    color: #fff;
+}
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.hero .btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #fff;
+    color: #0077cc;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.hero .btn:hover {
+    background: #f0f0f0;
+}
+
+/* Featured Jobs */
+.featured {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+.featured h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #0077cc;
+}
+.job-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.job-card h3 {
+    margin: 0 0 10px 0;
+}
+.job-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #0077cc;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+.job-card a:hover {
+    background: #005fa3;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #fff;
+    color: #333;
+    margin-top: 30px;
+}
+
+
+/* css for search bar */
+/* Hero Section (center content) */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #083D77;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Search Bar Styling */
+.search-bar {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    background: #fff;
+    padding: 10px;
+    border-radius: 50px;
+}
+
+.search-bar input {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+    width: 220px;
+}
+
+.search-bar button {
+    padding: 12px 20px;
+    background: #0077cc;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background: #005fa3;
+}
+
+
+
+

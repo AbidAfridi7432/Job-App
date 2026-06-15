@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>JobNest</title>
+</head>
+<body>
+
+<h1>Welcome to JobNest</h1>
+
+<!-- Add this anywhere you want -->
+<a th:href="@{/admin/dashboard}" class="admin-btn">
+    Admin Panel
+</a>
+<div th:replace="admin/fragments/admin-home :: adminHome"></div>
+
+</body>
+</html>

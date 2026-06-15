@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add Job</title>
+    <link rel="stylesheet" th:href="@{/css/admin.css}">
+</head>
+<body>
+
+<div th:replace="admin/fragments/navbar :: adminNavbar"></div>
+
+<div class="layout">
+    <div th:replace="admin/fragments/sidebar :: adminSidebar"></div>
+
+    <main class="content">
+        <h1>Add New Job</h1>
+
+        <form class="job-form">
+            <input type="text" placeholder="Job Title" required>
+            <input type="text" placeholder="Company" required>
+            <input type="text" placeholder="Location" required>
+            <button type="submit">Save Job</button>
+        </form>
+    </main>
+</div>
+
+</body>
+</html>
